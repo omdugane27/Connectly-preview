@@ -16,7 +16,8 @@
       "output": "single"
     },
     "experiments": {
-      "staticRendering": false
+      "staticRendering": false,
+      "baseUrl": "/Connectly-preview"
     }
   }
 }
