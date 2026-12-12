@@ -21,7 +21,7 @@ jobs:
         with:
           node-version: 22
       - name: Install dependencies
-        run: npm install --legacy-peer-deps && npx expo install react-dom expo-router
+        run: npm install --legacy-peer-deps
       - name: Build Expo web
         run: npx expo export --platform web --output-dir dist
       - name: Upload Pages artifact
