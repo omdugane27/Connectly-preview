@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Connectly Preview",
+    "slug": "connectly-preview",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F7F6FC"
+    },
+    "assetBundlePatterns": ["**/*"]
+  }
+}
