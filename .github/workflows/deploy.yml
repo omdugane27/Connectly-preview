@@ -23,7 +23,7 @@ jobs:
       - name: Install dependencies
         run: npm install --legacy-peer-deps
       - name: Build Expo web
-        run: npx expo export --platform web --output-dir dist --base-url /Connectly-preview/
+        run: npx expo export --platform web --output-dir dist
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
