@@ -8,6 +8,12 @@
     "splash": {
       "backgroundColor": "#F7F6FC"
     },
-    "assetBundlePatterns": ["**/*"]
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    }
   }
 }
